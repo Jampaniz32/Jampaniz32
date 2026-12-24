@@ -4,7 +4,7 @@
 
 I'm interested in how technology and business work together: understanding how an organization operates, using data to support decisions, and building information systems that make processes simpler.
 
-## Featured projects
+## Featured projectss
 
 ### StudiaRepo
 A platform where university students in Mozambique share study notes, tests and exams. I am building the whole product: student web app, admin area, API and background worker. It includes file review, a points system, and AI-generated summaries and practice questions. In active development, private repository.
